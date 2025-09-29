@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  @font-face {
+        font-family:'inter' ;
+        src: url('inter.ttf');
+    }
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    margin:20px auto;
+    align-items: center;
+    width: 80%;
+}
+.logo{
+ font-family: 'inter';
+ font-weight: bold;
+ font-size: 20px;
+}
+.navlinks{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.navlinks a{
+    text-decoration: none;
+    color: #475467;
+    font-size: 14px;
+    font-family: 'inter';
+}
+.btn{
+    background: #331064;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-family: 'inter';
+}
+.main{
+    display: flex;
+    background:#331064;
+    width: 80%;
+    margin:60px auto;
+    border-radius: 15px;
+    justify-content: space-between;
+    height: 550px;
+  
+}
+
+.head{
+    color: white;
+    font-size:60px;
+  margin-top: 50px;
+  margin-left: 40px;
+ margin-bottom: 20px;
+  font-family: 'inter';
+  font-weight:bold;
+}
+.hero{
+   color: #fff; 
+    margin-left: 40px;
+    margin-bottom: 20px;
+    line-height:2 ;
+   font-family: 'inter'; 
+   font-size: 18px;
+}
+ .google{
+    display: flex;
+    width:420px;
+    margin-left: 40px;
+    margin-top: 10px;
+    justify-content: space-between;
+ }
+ .image{
+    margin-top: 50px;
+ }
+ footer{
+    width: 65%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+   align-items: center;
+ }
